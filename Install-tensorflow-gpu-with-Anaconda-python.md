@@ -41,5 +41,5 @@ conda install spyder
 
 OPTIONAL: pip install tf-nightly
 
-python -m ipykernel install --user --name tf-gpu --display-name "TensorFlow-GPU-1.13"
+python -m ipykernel install --user --name tf-gpu --display-name "TensorFlow-GPU-2.1.0"
 
