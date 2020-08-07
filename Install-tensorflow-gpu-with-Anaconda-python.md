@@ -35,6 +35,8 @@ conda install ipykernel jupyter
 
 conda install pandas
 
+conda install scikit-learn
+
 conda install spyder
 
 OPTIONAL: pip install tf-nightly
